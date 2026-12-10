@@ -1,25 +1,43 @@
+<div align="center">
+
+<img src="docs/icon.svg" width="112" alt="">
+
 # Story Recall for KOReader
 
-*Deutsch: [README.de.md](README.de.md)*
+**Back in the story after a break.**<br>
+A spoiler-free AI recap, exactly up to where you are in the book.
 
-<!-- lang-note -->
-*Works in **English and German**: menus and texts follow KOReader's language. A German description is at the bottom of this page.*
+![KOReader plugin](https://img.shields.io/badge/KOReader-plugin-2f6f4f) ![Version](https://img.shields.io/github/v/release/Akrota/koreader-story-recall?label=version&color=1f6feb) ![Downloads](https://img.shields.io/github/downloads/Akrota/koreader-story-recall/total?label=downloads&color=2ea043) ![License](https://img.shields.io/badge/license-MIT-8b949e)
 
-A KOReader plugin that reminds you of the story so far, spoiler-free and exactly up to where you are in the book.
+<a href="https://github.com/Akrota/koreader-story-recall/releases/latest/download/storyrecall.koplugin.zip"><img src="docs/download.svg" height="46" alt="Download the ZIP"></a>
+
+[**Install**](#install) · [**Report a problem**](../../issues) · [**Deutsch**](README.de.md)
+
+</div>
+
+---
 
 > **Status: beta (0.9.9).** All automated tests pass on Linux. Tested on a Kobo with real Gemini and Claude requests. The other AI providers have not been tried with real requests yet.
 
-## Screenshots
+## What it does
 
-*The screenshots show the English interface; in a German KOReader the texts are German.*
+- **Recap after a break.** See what has happened so far when you reopen a book after a few days.
+- **Who was that again?** Select a name and see who it is. The lexicon lists characters, places and objects.
+- **Series recap.** Starting a new volume? Catch up on the previous ones.
+- **No spoilers.** Nothing ever shows more than what you have read.
+- **Works offline** once the notes are written. The AI is your choice, for example Google Gemini with a free tier.
+- **English and German:** the plugin follows KOReader's language.
+
+<div align="center">
 
 <table>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/menu.png" width="260" alt="Main menu"><br><sub>Main menu</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/recap.png" width="260" alt="Recap: the story so far, up to your place in the book"><br><sub>Recap: the story so far, up to your place in the book</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/lexicon.png" width="260" alt="Story lexicon: categories"><br><sub>Story lexicon: categories</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/lexicon-entry.png" width="260" alt="A lexicon entry with status, relation and timeline"><br><sub>A lexicon entry with status, relation and timeline</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/break-prompt.png" width="260" alt="Offer of a recap after a break"><br><sub>Offer of a recap after a break</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/book-menu.png" width="260" alt="Book and notes submenu"><br><sub>Book and notes submenu</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/settings.png" width="260" alt="AI settings"><br><sub>AI settings</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/recap.png" width="260" alt="Recap: the story so far, up to your place in the book"><br><sub>Recap: the story so far, up to your place in the book</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/lexicon.png" width="260" alt="Story lexicon: categories"><br><sub>Story lexicon: categories</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/lexicon-entry.png" width="260" alt="A lexicon entry with status, relation and timeline"><br><sub>A lexicon entry with status, relation and timeline</sub></td></tr>
 </table>
 
-## Features
+</div>
+
+<details>
+<summary><b>All features in detail</b></summary>
 
 - **A recap after a break:** if you reopen a book after a few days, you see what has happened so far and where the story stands.
 - **Story chronicle:** every chapter you've read, with a short summary and your own notes, plus a jump to each chapter.
@@ -40,7 +58,10 @@ A KOReader plugin that reminds you of the story so far, spoiler-free and exactly
 
 Nothing ever shows more than what you've read. Jumping ahead in the table of contents doesn't unlock anything.
 
-## AI and privacy
+</details>
+
+<details>
+<summary><b>AI and privacy</b></summary>
 
 The chapter notes are written by an AI of your choice:
 - Google Gemini (with a free tier)
@@ -59,9 +80,21 @@ Facts about characters are only ever added, never shortened or overwritten.
 
 If the provider is overloaded, the plugin waits by default and tries again later with the same model. If you like, it switches to another model after three failed attempts. A rough cost estimate per book and saving tips are in the guide (Settings → How does it work?).
 
-## Installation
+</details>
 
-1. Download the ZIP from [Releases](../../releases) and unpack it, or download this repository.
+<details>
+<summary><b>More screenshots</b></summary>
+
+<table>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/menu.png" width="260" alt="Main menu"><br><sub>Main menu</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/break-prompt.png" width="260" alt="Offer of a recap after a break"><br><sub>Offer of a recap after a break</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/book-menu.png" width="260" alt="Book and notes submenu"><br><sub>Book and notes submenu</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/settings.png" width="260" alt="AI settings"><br><sub>AI settings</sub></td></tr>
+</table>
+
+</details>
+
+## Install
+
+1. [**Download the ZIP**](https://github.com/Akrota/koreader-story-recall/releases/latest/download/storyrecall.koplugin.zip) and unpack it. Older versions are under [Releases](../../releases).
 2. Copy the folder **`storyrecall.koplugin`** to KOReader's `plugins` folder. On a Kobo, that is `.adds/koreader/plugins/`.
 3. Restart KOReader and open a book. A short guide appears.
 4. Go to **Tools → Story Recall → Settings → AI → Set up API key**, scan the QR code with your phone and paste the key.
@@ -69,9 +102,27 @@ If the provider is overloaded, the plugin waits by default and tries again later
 
 More details on usage are in [`storyrecall.koplugin/README.md`](storyrecall.koplugin/README.md).
 
-## Tests
+<details>
+<summary><b>Tests</b></summary>
 
 `tests/` contains KOReader test patches (`2-storyrecall-*.lua`), unit tests that run without KOReader (`unit_*.lua`) and scripts to generate the test books. `testbooks/` holds two generated, copyright-free books. For each test, copy **one** patch to KOReader's `patches/` folder. `tests/run_tests_mac.sh` shows the full sequence.
+
+</details>
+
+## More KOReader plugins
+
+<table>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-display"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-display/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-display"><b>Comic Display</b></a><br>Refresh against ghosting, dark borders and a clock for comics</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-levels"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-levels/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-levels"><b>Levels / Tonwerte</b></a><br>Tone curve for comics</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-panel-zoom"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-panel-zoom/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-panel-zoom"><b>Comic Panel Zoom</b></a><br>Panel-by-panel view (fork of JorgeTheFox's plugin)</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-dual-page"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-dual-page/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-dual-page"><b>Comic Dual Page</b></a><br>Double pages with detection (fork of KORComic)</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-cbz-converter"><img src="https://raw.githubusercontent.com/Akrota/koreader-cbz-converter/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-cbz-converter"><b>CBZ Converter</b></a><br>Convert comics, PDF and EPUB to CBZ on the device</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-folder-to-series"><img src="https://raw.githubusercontent.com/Akrota/koreader-folder-to-series/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-folder-to-series"><b>Folder to series</b></a><br>Comic folders to series with volume numbers</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-drive-library"><img src="https://raw.githubusercontent.com/Akrota/koreader-drive-library/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-drive-library"><b>Drive Library</b></a><br>Google Drive as a cloud library</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-guitar-tab-reader"><img src="https://raw.githubusercontent.com/Akrota/koreader-guitar-tab-reader/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-guitar-tab-reader"><b>Guitar Tab Reader</b></a><br>Guitar tabs and chords for e-ink</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-wifi-while-charging"><img src="https://raw.githubusercontent.com/Akrota/koreader-wifi-while-charging/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-wifi-while-charging"><b>Wi-Fi while charging</b></a><br>Keep Wi-Fi on while charging</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-zen-page-browser-gesture"><img src="https://raw.githubusercontent.com/Akrota/koreader-zen-page-browser-gesture/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-zen-page-browser-gesture"><b>Zen page browser gesture</b></a><br>Gesture for the ZenOS page browser</td></tr>
+</table>
 
 ## Who made this
 
@@ -83,26 +134,14 @@ There is no warranty and no guaranteed support. Bug reports are welcome as [issu
 
 How the AI providers are connected was inspired by the [X-Ray](https://github.com/ultimatejimmy/xray.koplugin) plugin for KOReader.
 
-## More plugins
-
-- [Comic Display](https://github.com/Akrota/koreader-comic-display): Refresh against ghosting, dark borders and a clock for comics
-- [Levels / Tonwerte](https://github.com/Akrota/koreader-comic-levels): Tone curve for comics
-- [Comic Panel Zoom](https://github.com/Akrota/koreader-comic-panel-zoom): Panel-by-panel view (fork of JorgeTheFox's plugin)
-- [Comic Dual Page](https://github.com/Akrota/koreader-comic-dual-page): Double pages with detection (fork of KORComic)
-- [CBZ Converter](https://github.com/Akrota/koreader-cbz-converter): Convert comics, PDF and EPUB to CBZ on the device
-- [Folder to series](https://github.com/Akrota/koreader-folder-to-series): Comic folders to series with volume numbers
-- [Drive Library](https://github.com/Akrota/koreader-drive-library): Google Drive as a cloud library
-- [Guitar Tab Reader](https://github.com/Akrota/koreader-guitar-tab-reader): Guitar tabs and chords for e-ink
-- [Wi-Fi while charging](https://github.com/Akrota/koreader-wifi-while-charging): Keep Wi-Fi on while charging
-- [Zen page browser gesture](https://github.com/Akrota/koreader-zen-page-browser-gesture): Gesture for the ZenOS page browser
-
 ## License
 
 [MIT](LICENSE)
 
 ---
 
-## Deutsch (Kurzbeschreibung)
+<details>
+<summary><b>Deutsche Beschreibung</b></summary>
 
 Ein KOReader-Plugin, das dich spoilerfrei an die bisherige Geschichte erinnert, genau bis zu deiner Stelle im Buch.
 
@@ -125,3 +164,5 @@ Ein KOReader-Plugin, das dich spoilerfrei an die bisherige Geschichte erinnert, 
 - **Frühere KI-Notizen:** Erstellst du die KI-Notizen neu (z. B. mit einem anderen Anbieter), bleibt der alte Stand aufgehoben, bis zu zwei pro Anbieter. Du kannst ohne neue Anfragen zurückwechseln.
 
 Die ausführliche deutsche Anleitung steht in der [README.de.md](README.de.md).
+
+</details>
